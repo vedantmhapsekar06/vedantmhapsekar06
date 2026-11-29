@@ -33,17 +33,7 @@ A fully local screening system with a recruiter mode (batch ranking) and a stude
 - **Reliable by design:** date-aware experience analysis (overlaps merged, gaps flagged), fault-tolerant batch processing, HTML-escaped output, and 24 unit tests that run without a model.
 `Python` `FastAPI` `Ollama (Llama 3.2)` `Sentence-Transformers` `scikit-learn` `SQLite`
  
-### [ResearchFlow](https://github.com/vedantmhapsekar06/Research_Flow) — Hybrid-Retrieval RAG for Research Papers
- 
-A local chatbot for asking questions across multiple research PDFs, with answers grounded in the source text and cited by page.
- 
-- **Structured ingestion:** page-by-page extraction and overlapping chunks (220 words, 40 overlap) that keep page and section metadata, stored in ChromaDB with a BM25 keyword index.
-- **Hybrid retrieval:** semantic search and BM25 fused with weighted Reciprocal Rank Fusion (0.6 / 0.4), absolute relevance floors, and per-paper balancing so comparison questions see every relevant paper.
-- **Grounded answers:** the model must cite `[Source N]` or return a `NOT_FOUND` marker; only the sources actually cited are returned, renumbered to match the answer.
-- **Conversational memory:** follow-up questions are rewritten into standalone search queries, with a fallback when the small model's rewrite is malformed.
-- **Robust backend:** SHA-256 de-duplication, upload validation, atomic storage writes, automatic retry of transient Ollama failures, and 44 automated tests.
-`Python` `FastAPI` `Ollama` `ChromaDB` `BM25` `PyMuPDF`
- 
+
 ---
  
 ## Other Projects
