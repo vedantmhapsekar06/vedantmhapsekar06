@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-Vedant Mhapsekar 
+ ## Vedant Mhapsekar 
 </p>
 
 <p align="center">
