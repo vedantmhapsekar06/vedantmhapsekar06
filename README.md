@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Learning+how+machines+learn+%F0%9F%A4%96;Exploring+LLMs%2C+RAG+%26+Explainable+AI;Curious+about+Computer+Vision+%F0%9F%91%81%EF%B8%8F;Thinking+about+AI+%2B+Cyber+Security+%F0%9F%94%90;Always+learning%2C+always+building" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Learning+how+machines+learn+%F0%9F%A4%96;Exploring+LLMs%2C+RAG+%26+Explainable+AI;Curious+about+Artificial+Intelligence+%F0%9F%91%81%EF%B8%8F;Thinking+about+AI+%2B+Systems+%F0%9F%94%90;Always+learning%2C+always+building" alt="Typing SVG"/>
   </a>
 </p>
 
