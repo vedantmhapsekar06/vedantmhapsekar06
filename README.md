@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vedant%20Mhapsekar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20%C2%B7%20Cyber%20Security&descAlignY=58&descSize=18" width="100%"/>
+Vedant Mhapsekar 
 </p>
 
 <p align="center">
