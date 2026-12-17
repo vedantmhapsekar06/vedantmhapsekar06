@@ -1,12 +1,12 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-##  Vedant Mhapsekar
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" width="100%"/>
 </p>
 
+<h1 align="center">Vedant Mhapsekar</h1>
+<h3 align="center">AI &amp; Data Science Student · Honours in Cyber Security</h3>
+
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Learning+how+machines+learn+%F0%9F%A4%96;Exploring+LLMs%2C+RAG+%26+Explainable+AI;Curious+about+Artificial+Intelligence+%F0%9F%91%81%EF%B8%8F;Thinking+about+AI+%2B+Systems+%F0%9F%94%90;Always+learning%2C+always+building" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Learning+by+building+end-to-end+ML+pipelines;Exploring+local+LLMs+and+multi-agent+systems;Making+model+decisions+explainable;Evaluating+models+honestly" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -21,48 +21,49 @@
 
 I'm a final-year **B.Tech student in Artificial Intelligence & Data Science** with **Honours in Cyber Security** at K.J. Somaiya College of Engineering, Mumbai.
 
-I enjoy understanding *why* a model works, not just *that* it works — and I care about building AI that is reliable, explainable and secure.
+I learn best by building things end to end, from raw data to a working app. I care about *why* a model gives an answer, not just *what* it says.
 
 ```python
 class Vedant:
-    degree      = "B.Tech, AI & Data Science (Honours: Cyber Security)"
-    based_in    = "Mumbai, India"
-    philosophy  = "Deterministic logic for decisions, LLMs for language, tests for everything in between"
-    open_to     = ["AI/ML internships", "Entry-level AI/ML roles"]
-
-    def currently_learning(self):
-        return ["Agentic AI & multi-agent systems", "Advanced RAG", "LLM evaluation", "MLOps"]
+    degree     = "B.Tech, AI & Data Science (Honours: Cyber Security)"
+    based_in   = "Mumbai, India"
+    philosophy = "Deterministic logic for decisions, LLMs for language, tests for everything in between"
+    open_to    = ["AI/ML internships", "Entry-level AI/ML roles"]
 ```
 
 ---
 
-## 🌱 What I've Been Learning
+## 🌱 What I've Learned So Far
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🧠 Machine Learning & Deep Learning**
-- Supervised & unsupervised learning, ensembles, model evaluation
-- Handling imbalanced data and feature engineering
-- Neural networks and CNNs with PyTorch & TensorFlow
+**🧠 Classical Machine Learning**
+- Full pipelines: EDA → feature engineering → training → evaluation
+- Random Forest, SVM and XGBoost, with model comparison
+- Handling imbalanced classes with SMOTE and stratified splits
+- Evaluation with ROC-AUC, confusion matrices and feature importance
 
-**💬 Generative AI & NLP**
-- Retrieval-Augmented Generation (dense + sparse retrieval)
-- Embeddings, vector databases and semantic search
-- Prompt engineering and running LLMs locally
+**🎬 Recommender Systems**
+- Collaborative filtering with ALS matrix factorisation
+- Content-based filtering with TF-IDF and cosine similarity
+- Offline evaluation: Precision@K, Recall@K and catalogue coverage
 
 </td>
 <td width="50%" valign="top">
 
-**👁️ Computer Vision**
-- Image classification with modern CNN backbones
-- Vision-language models like CLIP
-
+**💬 LLMs & NLP**
+- Running small LLMs locally with Ollama
+- Multi-agent pipelines where each agent has one job
+- Keeping judgment in code and using the LLM only to extract and narrate
+- Semantic similarity with sentence embeddings
+- Map-reduce summarisation of long text with BART
 
 **⚙️ Engineering**
-- Building clean, tested APIs around ML models
-- Data analysis and visualisation
+- Serving models through FastAPI and Flask APIs
+- Simple HTML/CSS/JS front ends for ML apps
+- Writing tests that run without a model
 
 </td>
 </tr>
@@ -72,33 +73,35 @@ class Vedant:
 
 ## 🔭 Interests
 
-| | Area | Why it excites me |
+| | Area | What draws me to it |
 |:-:|---|---|
-| 🤖 | **LLMs & Agentic AI** | Systems that reason, plan and use tools |
-| 📚 | **RAG & Information Retrieval** | Grounding language models in real knowledge |
-| 🔍 | **Explainable AI** | Making model decisions transparent and trustworthy |
-| 🛡️ | **AI Security** | Protecting AI systems — and using AI to protect systems |
-| 📊 | **Data Science** | Turning raw data into clear, useful insight |
+| 🔍 | **Explainable AI** | Every score should come with evidence you can check |
+| 🤖 | **LLM & Agent Systems** | Getting reliable results out of small, local models |
+| 🎯 | **Recommendation & Retrieval** | How behaviour and content tell different stories |
+| 🫀 | **ML for Health & Wellbeing** | Applying ML to signals like ECG data and screen time |
+| 📏 | **Honest Evaluation** | Knowing what a metric actually says, and what it doesn't |
 
 ---
 
-## 🛠️ Tools I Learn With
+## 🛠️ Tools I've Worked With
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,flask,mongodb,sqlite,git,github,linux,vscode&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,sklearn,fastapi,flask,sqlite,html,css,js,git,github,vscode&perline=11" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/imbalanced--learn-F7931E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sentence--Transformers-FF6F00?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
 </p>
 
 ---
