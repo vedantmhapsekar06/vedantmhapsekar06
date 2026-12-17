@@ -59,9 +59,6 @@ class Vedant:
 - Image classification with modern CNN backbones
 - Vision-language models like CLIP
 
-**🔐 Cyber Security**
-- Security fundamentals through my Honours track
-- Where AI meets security: robustness and safe AI
 
 **⚙️ Engineering**
 - Building clean, tested APIs around ML models
