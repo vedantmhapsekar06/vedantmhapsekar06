@@ -27,7 +27,6 @@ I learn best by building things end to end, from raw data to a working app. I ca
 class Vedant:
     degree     = "B.Tech, AI & Data Science (Honours: Cyber Security)"
     based_in   = "Mumbai, India"
-    philosophy = "Deterministic logic for decisions, LLMs for language, tests for everything in between"
     open_to    = ["AI/ML internships", "Entry-level AI/ML roles"]
 ```
 
